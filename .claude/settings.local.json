@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\GitHub CLI\\\\\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:LOCALAPPDATA\\\\Programs\\\\gh\\\\\" -ErrorAction SilentlyContinue)",
+      "PowerShell(git config --global user.name \"Zazaki-shun\"; git config --global user.email \"$\\(& 'C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe' api user --jq '.email' 2>&1\\)\")"
+    ]
+  }
+}
